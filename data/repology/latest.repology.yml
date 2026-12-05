@@ -103,6 +103,17 @@
     - jamie.magee@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: gptscript
+  visiblename: gptscript
+  version: 0.9.9
+  origversion: null
+  status: newest
+  summary: Build AI assistants that interact with your systems
+  maintainers:
+    - jamie.magee@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: gptscript
   visiblename: gptscript
