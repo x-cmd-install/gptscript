@@ -134,3 +134,27 @@
   status: newest
   licenses:
     - Apache 2.0
+- repo: vaur
+  srcname: gptscript
+  binname: gptscript
+  visiblename: gptscript
+  version: v0.9.8
+  origversion: v0.9.8-1
+  status: outdated
+  summary: Natural Language Programming
+  maintainers:
+    - drpebcak@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: gptscript-git
+  binname: gptscript-git
+  visiblename: gptscript-git
+  version: git
+  origversion: git-2
+  status: rolling
+  summary: Scripting AI for fun and profit (git build from latest commit to main)
+  maintainers:
+    - drpebcak@aur
+  licenses:
+    - Apache
